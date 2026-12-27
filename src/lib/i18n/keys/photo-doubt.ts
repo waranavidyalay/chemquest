@@ -1,0 +1,36 @@
+// English strings for the "photo-doubt" module.
+// Auto-translated into all locales by scripts/generate-translations.ts.
+// Add every user-visible string of the module here (prefix: "photo-doubt.").
+export const keys: Record<string, string> = {
+  "nav.photoDoubt": "Photo Doubt",
+  "module.photo-doubt.title": "Photo Doubt Solver",
+  "module.photo-doubt.desc": "Click a photo of any textbook question or handwritten problem and let the AI tutor solve and explain it step by step.",
+
+  "pd.lead": "Snap or upload a photo of any chemistry question — the AI tutor transcribes it, solves it step by step and explains every step in your language.",
+  "pd.dropzone.title": "Tap to capture or drop a photo here",
+  "pd.dropzone.hint": "A clear, well-lit photo works best. JPG or PNG.",
+  "pd.dropzone.aria": "Capture or choose a photo of your chemistry question",
+  "pd.preview.aria": "Question photo preview",
+  "pd.preview.remove": "Remove photo",
+  "pd.note.label": "What exactly should the tutor explain? (optional)",
+  "pd.note.placeholder": "e.g. Focus on why step 2 balances the equation",
+  "pd.language.label": "Answer language",
+  "pd.submit": "Solve my doubt",
+  "pd.submitting": "Solving…",
+  "pd.skeleton.thinking": "Reading your photo and solving…",
+  "pd.answer.title": "Answer",
+  "pd.recent.title": "Recent doubts",
+  "pd.recent.show": "Show full answer",
+  "pd.recent.hide": "Hide answer",
+  "pd.err.noImage": "Add a photo of your question first.",
+  "pd.err.notImage": "That file is not an image. Please choose a JPG or PNG photo.",
+  "pd.err.tooBig": "That photo is still too large after compression. Please try a smaller image.",
+  "pd.err.invalid": "We could not read that photo. Please retake it and try again.",
+  "pd.err.retryIn": "Too many requests. Please wait {seconds} seconds and try again.",
+  "pd.err.server": "The tutor is unavailable right now. Please try again in a moment.",
+  "pd.err.network": "Could not reach the tutor. Check your connection and try again.",
+  "pd.retry": "Retry",
+  "pd.xp.toast": "+10 XP — first photo doubt solved today!",
+  "pd.tip.title": "Tip for a better answer",
+  "pd.tip.body": "Photograph the full question in good light, keep the text flat and in focus, and add a note if you want one specific step explained in more detail.",
+};

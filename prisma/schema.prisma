@@ -1,0 +1,41 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  password  String
+  avatar    String?
+  country   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  progress  Profile?
+}
+
+model Profile {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  // Snapshot of the client Zustand game state (JSON-serialisable)
+  level     Int      @default(1)
+  xp        Int      @default(0)
+  atoms     Int      @default(50)
+  streak    Int      @default(1)
+  // JSON blobs stored as String (SQLite has no native JSON column type for Prisma lists)
+  unlockedElements String @default("[1,2,3,4,5,6,7,8,9,10]")
+  badges           String @default("[]")
+  quests           String @default("[]")
+  counters         String @default("{}")
+  lastVisit        String?
+  updatedAt DateTime @updatedAt
+}

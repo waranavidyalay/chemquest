@@ -1,0 +1,101 @@
+// English strings for the "ec-series" module.
+// Auto-translated into all locales by scripts/generate-translations.ts.
+// Add every user-visible string of the module here (prefix: "ec-series.").
+export const keys: Record<string, string> = {
+  "nav.ecSeries": "EC Series",
+  "module.ec-series.title": "Electrochemical Series Game",
+  "module.ec-series.desc": "Rank metals by reactivity in a drag-and-drop game and predict which displacement reactions will actually happen.",
+
+  // ── Tabs ──────────────────────────────────────────────────────────────────
+  "ec.tab.rank": "Rank the Metals",
+  "ec.tab.predict": "Displacement Predictor",
+  "ec.tab.ref": "E° Reference",
+
+  // ── Tab 1 · Ranking game ──────────────────────────────────────────────────
+  "ec.rank.title": "Reactivity Ladder Challenge",
+  "ec.rank.desc": "Arrange the 10 metals from most reactive at the top to least reactive at the bottom. Hydrogen is included as the reference line — every metal above it frees H₂ from dilute acids.",
+  "ec.rank.top": "Most reactive",
+  "ec.rank.bottom": "Least reactive",
+  "ec.rank.hint": "Drag a metal by its handle, or tap the arrows to nudge it one place — then check your order.",
+  "ec.rank.h2note": "H is included only as a reference: metals above H displace hydrogen from dilute acids, metals below it do not.",
+  "ec.rank.check": "Check order",
+  "ec.rank.reset": "Shuffle again",
+  "ec.rank.attempts": "Attempts: {n}",
+  "ec.rank.checked": "{n} of {total} metals are in the correct position.",
+  "ec.rank.again": "Adjust the red rows and check again.",
+  "ec.rank.correctPos": "Correct position",
+  "ec.rank.wrongPos": "Belongs at rank {n}",
+  "ec.rank.success.title": "Perfect ranking!",
+  "ec.rank.success.desc": "All 10 metals are in the right order — +25 XP earned.",
+  "ec.rank.e0.title": "Standard reduction potentials revealed",
+  "ec.rank.e0.desc": "More negative E° means the metal loses electrons more readily — it is a stronger reducing agent and therefore more reactive. H⁺/H₂ (0.00 V) is the arbitrary zero of the scale.",
+  "ec.rank.e0.col": "E° (V)",
+
+  // ── Accessibility (rank rows) ─────────────────────────────────────────────
+  "ec.a11y.drag": "Drag {m} to reorder",
+  "ec.a11y.up": "Move {m} up one place",
+  "ec.a11y.down": "Move {m} down one place",
+
+  // ── Toasts ────────────────────────────────────────────────────────────────
+  "ec.toast.rank.title": "Perfect ranking!",
+  "ec.toast.rank.desc": "All 10 metals in the correct order — +25 XP",
+  "ec.toast.predict.title": "Round complete",
+  "ec.toast.predict.desc": "{n} of {total} correct — +{xp} XP earned",
+
+  // ── Tab 2 · Displacement predictor ────────────────────────────────────────
+  "ec.predict.title": "Will it displace?",
+  "ec.predict.desc": "A metal strip is dipped into the salt solution of another metal. A metal displaces the ion of any metal below it in the series — call each case before you peek at the answer.",
+  "ec.predict.meta": "{n} curated cases · {xp} XP per correct answer",
+  "ec.predict.start": "Start round",
+  "ec.predict.progress": "Question {i} of {n}",
+  "ec.predict.score": "Score",
+  "ec.predict.xpEarned": "XP earned",
+  "ec.predict.question": "Can {x} displace {y}?",
+  "ec.predict.setup": "{x} strip dipped into {salt} solution",
+  "ec.predict.yes": "Yes — it displaces",
+  "ec.predict.no": "No reaction",
+  "ec.predict.correct": "Correct!",
+  "ec.predict.wrong": "Not quite",
+  "ec.predict.verdict.yes": "Displacement happens",
+  "ec.predict.verdict.no": "No reaction",
+  "ec.predict.equation": "Equation",
+  "ec.predict.why": "Why",
+  "ec.predict.next": "Next question",
+  "ec.predict.finish": "See summary",
+  "ec.predict.summary.title": "Round complete",
+  "ec.predict.summary.score": "{n} of {total} correct",
+  "ec.predict.summary.again": "Play again",
+
+  // ── Per-question explanations ─────────────────────────────────────────────
+  "ec.q.zn-cuso4.why": "Zinc sits above copper in the series — more reactive Zn pushes Cu²⁺ out of the solution and takes its place.",
+  "ec.q.cu-znso4.why": "No reaction — copper is below zinc, and a less reactive metal cannot displace a more reactive one from its salt solution.",
+  "ec.q.ag-cuso4.why": "No reaction — silver is far below copper in the series, so it cannot displace Cu²⁺ from copper(II) sulfate.",
+  "ec.q.mg-feso4.why": "Magnesium is far above iron — Mg hands its electrons to Fe²⁺, grey iron deposits out and the pale-green colour fades.",
+  "ec.q.fe-mgso4.why": "No reaction — iron is below magnesium, so it cannot displace Mg²⁺ from magnesium sulfate.",
+  "ec.q.zn-feso4.why": "Zinc is above iron — Zn displaces Fe²⁺, depositing grey iron while the solution turns towards ZnSO₄.",
+  "ec.q.cu-agno3.why": "Copper is above silver — Cu displaces Ag⁺, plating glittering silver needles onto the strip while the solution slowly turns blue.",
+  "ec.q.pb-cuso4.why": "Lead is above copper — Pb displaces Cu²⁺ and passes into solution as Pb²⁺ while red-brown copper deposits out.",
+  "ec.q.mg-caso4.why": "No reaction — calcium sits above magnesium in the series, so Mg cannot displace Ca²⁺ from its salt.",
+  "ec.q.al-znso4.why": "Aluminium is above zinc — Al displaces Zn²⁺ and enters the solution as Al³⁺ while zinc deposits out.",
+
+  // ── Tab 3 · Reference table ───────────────────────────────────────────────
+  "ec.ref.title": "Standard Electrode Potentials (E°)",
+  "ec.ref.desc": "Standard reduction potentials at 25 °C, 1 M solutions and 1 atm gas pressure, sorted from most negative to most positive. Each half-cell is written as ion/metal for the reduction Mⁿ⁺ + ne⁻ → M.",
+  "ec.ref.col.couple": "Electrode",
+  "ec.ref.col.e0": "E° (V)",
+  "ec.ref.col.scale": "Scale",
+  "ec.ref.legend.reducing": "Most negative E° · strongest reducing agent · most reactive metal",
+  "ec.ref.legend.oxidising": "Most positive E° · strongest oxidising agent",
+  "ec.ref.howto.title": "How to read the series",
+  "ec.ref.howto.desc": "E° measures how eagerly a half-cell gains electrons under standard conditions. Its sign decides who is oxidised and who is reduced — and that single number predicts displacement reactions, electrode choices and corrosion.",
+  "ec.ref.point.read.title": "Higher E° → better oxidising agent",
+  "ec.ref.point.read.desc": "The more positive the reduction potential, the more easily the ion gains electrons, so it is reduced and acts as the oxidising agent. More negative E° → the metal loses electrons easily and is the stronger reducing agent.",
+  "ec.ref.point.displace.title": "Predicting displacement",
+  "ec.ref.point.displace.desc": "A metal displaces the ion of any metal below it (more positive E°). The cell potential E°(ion) − E°(metal) must be positive for the displacement to be spontaneous.",
+  "ec.ref.point.electrodes.title": "Choosing electrodes",
+  "ec.ref.point.electrodes.desc": "In a galvanic cell the more negative electrode is the anode (−) and the more positive one the cathode (+). Cell voltage = E°(cathode) − E°(anode).",
+  "ec.ref.point.corrosion.title": "Corrosion & protection",
+  "ec.ref.point.corrosion.desc": "A metal with a lower E° corrodes when in electrical contact with one of higher E°. Bolting a more reactive metal (Mg or Zn) onto iron pipes protects them — the sacrificial anode.",
+  "ec.ref.point.hydrogen.title": "The hydrogen reference",
+  "ec.ref.point.hydrogen.desc": "H⁺/H₂ is defined as exactly 0.00 V. Every metal above hydrogen frees H₂ from dilute acids; metals below hydrogen (Cu, Ag, Au) do not.",
+};

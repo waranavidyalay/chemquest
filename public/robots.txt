@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Allow: /api/health
+
+Sitemap: https://chemquest.app/sitemap.xml
